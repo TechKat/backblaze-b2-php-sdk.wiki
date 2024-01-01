@@ -47,14 +47,59 @@ $corsRules = $bucket->getCORSRules();
 //  ...
 ```
 
+# Get the bucket's SSE configuration
+
+```php
+$sse = $bucket->getServerSideEncryption();
+// e.g [
+//    'algorithm' => 'AES256',
+//    'mode' => 'SSE-B2',
+//  ],
+//  ...
+```
+
+# Get the bucket's file-lock configuration
+
+```php
+$fileLock = $bucket->getFileLock();
+// e.g [0] => [
+//    'defaultRetention' => [
+//      'mode' => 'value',
+//      'period' => 'value',
+//    ],
+//    'isFileLockEnabled' => true,
+//  ],
+//  ...
+```
+
 # Get the bucket's lifecycle rules as an array
 
 ```php
 $lifecycleRules = $bucket->getLifeCycleRules();
-// e.g [0] => [
+// e.g [
 //    'daysFromHidingToDeleting' => 7
 //    'daysFromUploadingToHiding' => null,
 //    'fileNamePrefix' => null,
+//  ],
+//  ...
+```
+
+# Get the bucket's replication configuration
+
+```php
+$replication = $bucket->getReplicationConfig();
+// e.g [asReplicationSource] => [
+//    'replicationRules' => [
+//      [0] => [
+//        'destinationBucketId' => 'DESTINATION_BUCKET_ID',
+//        'fileNamePrefix' => 'value',
+//        'includeExistingFiles' => true,
+//        'isEnabled' => true,
+//        'priority' => 1,
+//        'replicationRuleName' => 'demo-replication',
+//      ],
+//    ],
+//    'sourceApplicationKeyId' => 'KEY_ID',
 //  ],
 //  ...
 ```
