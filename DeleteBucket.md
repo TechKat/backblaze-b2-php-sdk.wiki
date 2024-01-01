@@ -21,6 +21,8 @@ return $response;
 
 During the deletion process, the `listBucket` method will be called with the `forceRefresh` parameter set to `TRUE`. This is to ensure the cache is updated with an accurate listing of remaining buckets.
 
+The API response is what the deleted bucket metadata used to be.
+
 ```jsonc
 {
   "accountId": "YOUR_ACCOUNT_ID",
