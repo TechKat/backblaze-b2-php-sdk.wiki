@@ -1,5 +1,3 @@
-# CancelLargeFile
-
 # How To Use
 
 ```php
