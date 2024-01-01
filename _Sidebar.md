@@ -1,1 +1,32 @@
-This page will list all the available Backblaze B2 API's native endpoints available that this library contains.
+Below is a list of all the available native API endpoints that this library currently supports:
+---
+* [cancelLargeFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [copyFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [copyPart](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [createBucket](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [createKey](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [deleteBucket](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [deleteFileVersion](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [deleteKey](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [downloadFileById](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [downloadFileByName](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [finishLargeFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [getDownloadAuthorization](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [getFileInfo](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [getUploadPartUrl](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [getUploadUrl](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [hideFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [listBuckets](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [listFileNames](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [listFileVersions](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [listKeys](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [listParts](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [listUnfinishedLargeFiles](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [startLargeFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [updateBucket](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [updateFileLegalHold](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [updateFileRetention](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [uploadFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+* [uploadPart](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
+
+_ * When new endpoints on the BackBlaze B2 API become available, and this package begins to support it, this sidebar will be updated accordingly._
