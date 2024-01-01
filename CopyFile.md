@@ -36,6 +36,6 @@ return $response;
 }
 ```
 
-# BackBlaze B2 API Documentation
+# Backblaze B2 API Documentation
 
 https://www.backblaze.com/apidocs/b2-copy-file
