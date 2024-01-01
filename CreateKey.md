@@ -34,14 +34,14 @@ return $response;
 {
   "keyName": "A-Leash-A-Keys",
   "applicationKeyId": "NEW_KEY_ID",
-  "capabilities": [{
+  "capabilities": [
     "listKeys",
     "listAllBucketNames",
     "listBuckets",
     "readBuckets",
     "writeBuckets",
     // ...
-  }],
+  ],
   // ...
 }
 ```
