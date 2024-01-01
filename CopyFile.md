@@ -32,7 +32,7 @@ return $response;
   "contentType": "type/format",
   "fileId": "4_zabcd123456efghijk7890_f123ab456a7890123_d20240101_m004829_c000_v0001016_t0028",
   "fileName": "a_file_name.ext",
-  /* ... */
+  \/* ... */
 }
 ```
 
