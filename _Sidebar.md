@@ -28,5 +28,3 @@ Below is a list of all the available native API endpoints that this library curr
 * [updateFileRetention](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
 * [uploadFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
 * [uploadPart](https://github.com/TechKat/backblaze-b2-php-sdk/wiki/Backblaze-B2-Native-API-Endpoints)
-
-_ * When new endpoints on the BackBlaze B2 API become available, and this package begins to support it, this sidebar will be updated accordingly._
