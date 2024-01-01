@@ -1,5 +1,7 @@
 Below is a list of all the available native API endpoints that this library currently supports:
+
 ---
+
 * [cancelLargeFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki)
 * [copyFile](https://github.com/TechKat/backblaze-b2-php-sdk/wiki)
 * [copyPart](https://github.com/TechKat/backblaze-b2-php-sdk/wiki)
