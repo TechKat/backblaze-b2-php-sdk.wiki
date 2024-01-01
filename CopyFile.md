@@ -21,7 +21,7 @@ return $response;
 
 # Expected Result
 
-```json
+```
 {
   "accountId": "YOUR_ACCOUNT_ID",
   "action": "copy",
