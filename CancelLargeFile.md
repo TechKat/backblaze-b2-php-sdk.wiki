@@ -27,3 +27,7 @@ return $response;
   "fileName": "bigfile.dat",
 }
 ```
+
+# Backblaze B2 API Documentation
+
+https://www.backblaze.com/apidocs/b2-cancel-large-file
