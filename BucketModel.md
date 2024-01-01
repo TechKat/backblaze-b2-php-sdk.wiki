@@ -31,20 +31,20 @@ $revision = $bucket->getRevision();
 ```php
 $corsRules = $bucket->getCORSRules();
 // e.g [0] => [
-//              'allowedHeaders' => [
-//                'authorization',
-//                'range'
-//              ],
-//              'allowedOperations' => [
-//                'b2_download_file_by_id',
-//                'b2_download_file_by_name',
-//              ],
-//              'allowedOrigins' => ['https'],
-//              'corsRuleName' => 'downloadFromAnyHttpsOrigin',
-//              'exposeHeaders' => null,
-//              'maxAgeSeconds' => 3600,
-//            ],
-//            ...
+//    'allowedHeaders' => [
+//      'authorization',
+//      'range'
+//    ],
+//    'allowedOperations' => [
+//      'b2_download_file_by_id',
+//      'b2_download_file_by_name',
+//    ],
+//    'allowedOrigins' => ['https'],
+//    'corsRuleName' => 'downloadFromAnyHttpsOrigin',
+//    'exposeHeaders' => null,
+//    'maxAgeSeconds' => 3600,
+//  ],
+//  ...
 ```
 
 # Get the bucket's lifecycle rules as an array
@@ -52,9 +52,9 @@ $corsRules = $bucket->getCORSRules();
 ```php
 $lifecycleRules = $bucket->getLifeCycleRules();
 // e.g [0] => [
-//              'daysFromHidingToDeleting' => 7
-//              'daysFromUploadingToHiding' => null,
-//              'fileNamePrefix' => null,
-//            ],
-//            ...
+//    'daysFromHidingToDeleting' => 7
+//    'daysFromUploadingToHiding' => null,
+//    'fileNamePrefix' => null,
+//  ],
+//  ...
 ```
