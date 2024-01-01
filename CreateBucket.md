@@ -21,15 +21,9 @@ return $response;
 
 # Expected Result
 
-```jsonc
-{
-  "accountId": "YOUR_ACCOUNT_ID",
-  "bucketId": "BUCKET_ID",
-  "bucketName": "This-Bucket-Is-So-Cool",
-  "bucketType": "allPrivate",
-  // ...
-}
-```
+After the successful creation of a bucket, instead of a typical JSON response from the API, a new `Bucket` model will be created, providing the use of the methods listed here:
+
+https://github.com/TechKat/backblaze-b2-php-sdk/wiki/BucketModel
 
 # Backblaze B2 API Documentation
 
