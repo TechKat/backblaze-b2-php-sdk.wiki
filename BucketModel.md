@@ -26,7 +26,7 @@ $revision = $bucket->getRevision();
 // e.g 2
 ```
 
-# Get the bucket's Cross-Origin-Resource-Sharing rules as an array.
+# Get the bucket's CORS rules as an array.
 
 ```php
 $corsRules = $bucket->getCORSRules();
