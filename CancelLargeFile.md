@@ -11,7 +11,7 @@ $applicationKey = '...';
 $client = new Client($keyID, $applicationKey);
 
 $response = $client->cancelLargeFile([
-  'fileId' => '4_za71f544e781e6891531b001a_f200ec353a2184825_d20160409_m004829_c000_v0001016_t0028',
+  'fileId' => 'B2_FILE_ID',
 ]);
 
 return $response;
@@ -21,9 +21,9 @@ return $response;
 
 ```jsonc
 {
-  "fileId": "4_za71f544e781e6891531b001a_f200ec353a2184825_d20160409_m004829_c000_v0001016_t0028",
+  "fileId": "B2_FILE_ID",
   "accountId": "YOUR_ACCOUNT_ID",
-  "bucketId": "4a48fe8875c6214145260818",
+  "bucketId": "BUCKET_ID",
   "fileName": "bigfile.dat",
 }
 ```
